@@ -1,22 +1,44 @@
-# Victor Dada | Personal Portfolio
+# Victor Dada
 
-A responsive, single-page portfolio built as a static HTML/CSS/JS site for GitHub Pages.
+**Software Engineer | Applied AI Engineer | AI Researcher**
 
-## Publish at https://victordada.github.io/
+Welcome to my personal portfolio.
 
-1. Create a public GitHub repository named **victordada.github.io** under the `deevictor1` account.
-2. Upload `index.html` and the `assets/` folder to the repository root.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select `main` and `/ (root)`, then Save.
-6. Wait for GitHub Pages to publish. The site should appear at https://victordada.github.io/.
+I'm a software engineer with over four years of experience building web applications and software products. My work spans full-stack development, backend engineering, AI integration and applied machine learning.
 
-## Before sharing with recruiters
+I recently completed a Master of Research in Artificial Intelligence, where I investigated robustness in open-vocabulary object detection, with a focus on cross-modal reasoning and test-time adaptation.
 
-- Check the CV download opens correctly.
-- Confirm the LinkedIn and GitHub links.
-- Review the project descriptions and remove anything you cannot publicly disclose.
-- Replace the CV in `assets/` if you want to use a different version.
-- GitHub Pages may take a few minutes to publish after the first setup.
+## Areas of Interest
 
-The site is intentionally static, so it needs no build step, package installation or backend.
+- Applied Artificial Intelligence and Machine Learning
+- Large Language Models and Retrieval-Augmented Generation (RAG)
+- Computer Vision and Multimodal AI
+- Backend and Full-Stack Engineering
+- AI-powered software products and intelligent automation
+
+## Technical Stack
+
+**Languages:** PHP, JavaScript, TypeScript, Python, SQL
+
+**Backend:** Laravel, Node.js
+
+**Frontend:** Vue.js, React, Next.js
+
+**AI/ML:** PyTorch, Transformers, OpenAI APIs, CLIP, GroundingDINO
+
+**Data and Infrastructure:** MySQL, Redis, Supabase, PostgreSQL, pgvector
+
+## Research
+
+My MRes research explored:
+
+**Cross-Modal Reasoning-Aware Test-Time Training (CRATTT) for Robust Open-Vocabulary Object Detection.**
+
+The work investigated how open-vocabulary object detectors respond to image corruption and explored approaches to improving their reliability through test-time adaptation.
+
+## Connect
+
+- **Portfolio:** https://deevictor1.github.io/
+- **LinkedIn:** https://www.linkedin.com/in/victor-dada/
+- **GitHub:** https://github.com/deevictor1
+- **Email:** dadavictord@gmail.com
