@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101820">
+  <meta name="description" content="Victor Dada is a Software Engineer and Applied AI Engineer building production software, LLM-powered applications and robust AI systems.">
+  <title>Victor Dada | Software Engineer & Applied AI Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#101820;--panel:#17232d;--panel2:#1b2a35;--text:#f2f4ef;--muted:#aab7bd;--line:#2b3a44;--accent:#c7f36b;--accent2:#d9f99d;--ink:#142018;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(16,24,32,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font:800 18px Manrope,sans-serif;letter-spacing:-.7px}.brand span{color:var(--accent)}.navlinks{display:flex;gap:27px;align-items:center;font-size:13px;color:var(--muted)}.navlinks a:hover{color:var(--accent)}.nav-cta{border:1px solid #53616a;padding:9px 15px;border-radius:5px;color:var(--text)!important}
+    .hero{padding:100px 0 88px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:460px;height:460px;border:1px solid rgba(199,243,107,.12);border-radius:50%;right:-170px;top:20px;box-shadow:0 0 0 55px rgba(199,243,107,.025),0 0 0 110px rgba(199,243,107,.018);pointer-events:none}.eyebrow,.kicker{font:500 11px "DM Mono",monospace;text-transform:uppercase;letter-spacing:2px;color:var(--accent)}.hero h1{font:800 clamp(46px,7vw,82px)/1.04 Manrope,sans-serif;letter-spacing:-4px;max-width:850px;margin:23px 0}.hero h1 em{font-style:normal;color:var(--accent)}.hero-copy{max-width:680px;font-size:18px;color:var(--muted);line-height:1.8}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 18px;border-radius:5px;font-weight:700;font-size:13px;transition:.2s}.btn-primary{background:var(--accent);color:var(--ink)}.btn-primary:hover{background:var(--accent2);transform:translateY(-2px)}.btn-secondary{border:1px solid #52616b;color:var(--text)}.btn-secondary:hover{border-color:var(--accent);color:var(--accent)}.hero-meta{display:flex;gap:25px;flex-wrap:wrap;margin-top:52px;color:var(--muted);font:11px "DM Mono",monospace;text-transform:uppercase;letter-spacing:1px}.hero-meta span:before{content:"";display:inline-block;width:6px;height:6px;background:var(--accent);border-radius:50%;margin:0 9px 1px 0}
+    section{padding:82px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:35px}.section-head h2{font:700 clamp(30px,4vw,43px)/1.1 Manrope,sans-serif;letter-spacing:-1.8px;margin:10px 0 0}.section-intro{max-width:440px;color:var(--muted);font-size:14px;margin:0}.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:55px}.about-text{font-size:17px;color:#d1d9d9;line-height:1.9}.about-text strong{color:var(--text)}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{background:var(--panel);padding:22px;border:1px solid var(--line);min-height:118px}.stat b{font:800 30px Manrope;color:var(--accent);display:block}.stat span{font-size:12px;color:var(--muted)}
+    .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill{padding:23px;background:var(--panel);border:1px solid var(--line)}.skill h3{font:700 15px Manrope;margin:0 0 13px}.tags{display:flex;gap:7px;flex-wrap:wrap}.tag{font:11px "DM Mono",monospace;padding:6px 8px;background:#22323d;color:#d4dfdf;border-radius:3px}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{background:var(--panel);border:1px solid var(--line);padding:26px;display:flex;flex-direction:column;min-height:265px;transition:.22s}.project:hover{border-color:#78934c;transform:translateY(-3px)}.project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}.project-type{font:10px "DM Mono";text-transform:uppercase;letter-spacing:1.5px;color:var(--accent)}.project-mark{width:34px;height:34px;border:1px solid #53616b;display:grid;place-items:center;color:var(--accent);font:14px "DM Mono"}.project h3{font:700 21px Manrope;letter-spacing:-.5px;margin:0 0 10px}.project p{color:var(--muted);font-size:13px;margin:0 0 20px}.project .tags{margin-top:auto}.project .tag{background:#202f39}
+    .experience{display:grid;grid-template-columns:220px 1fr;gap:30px;padding:25px 0;border-top:1px solid var(--line)}.experience:first-of-type{border-top:0}.exp-date{font:11px "DM Mono";color:var(--accent);letter-spacing:.5px}.exp-main h3{font:700 18px Manrope;margin:0}.exp-company{color:var(--muted);font-size:13px;margin:4px 0 12px}.exp-main p{color:#c2cdcf;font-size:13px;max-width:750px;margin:0}
+    .research-box{background:var(--panel);border:1px solid var(--line);padding:30px;display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center}.research-box h3{font:700 23px Manrope;margin:8px 0}.research-box p{color:var(--muted);font-size:14px;max-width:720px;margin:0}.degree{font:11px "DM Mono";color:var(--accent);text-align:right;white-space:nowrap}
+    .contact{padding:88px 0 95px;background:var(--accent);color:var(--ink);border:0}.contact .kicker{color:#40532b}.contact h2{font:800 clamp(36px,6vw,62px)/1.08 Manrope;letter-spacing:-2.8px;max-width:700px;margin:15px 0}.contact p{max-width:600px;color:#3e4d37}.contact-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.contact .btn-primary{background:var(--ink);color:var(--accent)}.contact .btn-secondary{border-color:#667b4a;color:var(--ink)}.footer{padding:22px 0;color:var(--muted);font:11px "DM Mono";display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer a:hover{color:var(--accent)}
+    .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:760px){.wrap{width:min(100% - 34px,var(--max))}.nav{height:64px}.navlinks{gap:14px}.navlinks a:not(.nav-cta){display:none}.hero{padding:75px 0 65px}.hero h1{letter-spacing:-2.5px}.hero-copy{font-size:16px}.section-head{display:block}.section-intro{margin-top:16px}.about-grid{grid-template-columns:1fr;gap:25px}.skill-grid{grid-template-columns:1fr 1fr}.project-grid{grid-template-columns:1fr}.experience{grid-template-columns:1fr;gap:8px}.research-box{grid-template-columns:1fr}.degree{text-align:left}.hero-meta{gap:14px;margin-top:38px}section{padding:65px 0}}
+    @media(max-width:430px){.skill-grid{grid-template-columns:1fr}.hero h1{font-size:45px}.hero-actions .btn{width:100%;justify-content:center}.stats{gap:8px}.stat{padding:16px}.stat b{font-size:25px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+<header class="topbar"><div class="wrap nav">
+  <a class="brand" href="#home">VICTOR<span>.</span></a>
+  <nav class="navlinks" aria-label="Main navigation">
+    <a href="#about">About</a><a href="#capabilities">Capabilities</a><a href="#work">Selected work</a><a href="#experience">Experience</a><a class="nav-cta" href="#contact">Let's talk ↗</a>
+  </nav>
+</div></header>
+<main>
+  <section class="hero" id="home" style="border:0"><div class="wrap">
+    <div class="eyebrow">Software Engineer · Applied AI · Greater Manchester, UK</div>
+    <h1>I build software.<br>I make it <em>intelligent.</em></h1>
+    <p class="hero-copy">I'm Victor Dada, a Software Engineer and Applied AI Engineer with 4+ years of experience building production applications, backend systems and AI-powered products. I bring hands-on software engineering together with postgraduate research in Artificial Intelligence.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#work">Explore my work <span>↘</span></a>
+      <a class="btn btn-secondary" href="assets/Victor_Dada_CV.pdf" target="_blank" rel="noopener">View my CV ↗</a>
+      <a class="btn btn-secondary" href="mailto:dadavictord@gmail.com">Email me ↗</a>
+    </div>
+    <div class="hero-meta"><span>4+ years engineering</span><span>MRes AI, Distinction</span><span>Open to opportunities</span></div>
+  </div></section>
+
+  <section id="about"><div class="wrap reveal">
+    <div class="section-head"><div><div class="kicker">01 / About</div><h2>Engineering with<br>an applied AI mindset.</h2></div><p class="section-intro">I enjoy working where reliable software engineering meets practical artificial intelligence.</p></div>
+    <div class="about-grid">
+      <div class="about-text">My experience spans <strong>full-stack development, API design, production systems and AI integration</strong>. At Curacel, I worked on healthcare technology products and contributed to LLM-powered clinical claims-vetting and conversational AI workflows. Alongside commercial engineering, I recently completed an <strong>MRes in Artificial Intelligence with Distinction</strong>, researching the robustness of open-vocabulary object detection systems. I care about building technology that is useful, dependable and grounded in real-world needs.</div>
+      <div class="stats"><div class="stat"><b>4+</b><span>Years of professional software experience</span></div><div class="stat"><b>9,000+</b><span>Insurers and healthcare providers served by Curacel's platform</span></div><div class="stat"><b>MRes</b><span>Artificial Intelligence, Distinction</span></div><div class="stat"><b>1st</b><span>Class BTech, Building Technology</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="capabilities"><div class="wrap reveal">
+    <div class="section-head"><div><div class="kicker">02 / Capabilities</div><h2>What I work with.</h2></div><p class="section-intro">A practical toolkit across product engineering, backend systems and applied AI.</p></div>
+    <div class="skill-grid">
+      <div class="skill"><h3>Software engineering</h3><div class="tags"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">REST APIs</span></div></div>
+      <div class="skill"><h3>Frontend & product</h3><div class="tags"><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Vue.js</span><span class="tag">Tailwind CSS</span><span class="tag">Inertia.js</span></div></div>
+      <div class="skill"><h3>AI & LLM engineering</h3><div class="tags"><span class="tag">LLM integration</span><span class="tag">RAG</span><span class="tag">Prompt engineering</span><span class="tag">Embeddings</span><span class="tag">LLM evaluation</span></div></div>
+      <div class="skill"><h3>Machine learning</h3><div class="tags"><span class="tag">PyTorch</span><span class="tag">Computer vision</span><span class="tag">CLIP</span><span class="tag">GroundingDINO</span><span class="tag">LoRA</span></div></div>
+      <div class="skill"><h3>Data & infrastructure</h3><div class="tags"><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">Redis</span><span class="tag">Supabase</span><span class="tag">pgvector</span><span class="tag">Ollama</span></div></div>
+      <div class="skill"><h3>Engineering practice</h3><div class="tags"><span class="tag">Git</span><span class="tag">PHPUnit</span><span class="tag">CI/CD</span><span class="tag">Agile</span><span class="tag">Debugging</span><span class="tag">Code review</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="work"><div class="wrap reveal">
+    <div class="section-head"><div><div class="kicker">03 / Selected work</div><h2>Things I've built<br>and explored.</h2></div><p class="section-intro">A selection of applied AI projects and engineering work. Some commercial work is described at a high level because it was built within a company's products.</p></div>
+    <div class="project-grid">
+      <article class="project"><div class="project-top"><span class="project-type">Applied AI · RAG</span><span class="project-mark">01</span></div><h3>Voice-enabled RAG document search</h3><p>A document intelligence application supporting ingestion, semantic retrieval and source-cited answers, with voice input and spoken responses.</p><div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Supabase</span><span class="tag">pgvector</span><span class="tag">OpenAI</span></div></article>
+      <article class="project"><div class="project-top"><span class="project-type">AI engineering · Voice</span><span class="project-mark">02</span></div><h3>AI consultation role-play simulator</h3><p>A voice-enabled simulator featuring an AI patient, streamed responses, browser speech recognition and structured feedback against communication criteria.</p><div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Django</span><span class="tag">Python</span><span class="tag">LLM APIs</span></div></article>
+      <article class="project"><div class="project-top"><span class="project-type">Research · Computer vision</span><span class="project-mark">03</span></div><h3>Robust open-vocabulary object detection</h3><p>MRes research investigating vision-language object detector robustness under distribution shift, using corruption benchmarks and adaptation techniques.</p><div class="tags"><span class="tag">PyTorch</span><span class="tag">GroundingDINO</span><span class="tag">CLIP</span><span class="tag">LoRA</span><span class="tag">ImageNet-C</span></div></article>
+      <article class="project"><div class="project-top"><span class="project-type">Commercial · Conversational AI</span><span class="project-mark">04</span></div><h3>Business conversational AI platform</h3><p>At Curacel, contributed to a multi-tenant platform connecting business-specific knowledge bases to AI agents across voice and messaging channels.</p><div class="tags"><span class="tag">Laravel</span><span class="tag">Node.js</span><span class="tag">WebSockets</span><span class="tag">RAG</span><span class="tag">Speech APIs</span></div></article>
+    </div>
+    <p style="font-size:11px;color:var(--muted);margin-top:18px">Project descriptions reflect my individual contributions and publicly shareable details. Commercial implementation details remain confidential.</p>
+  </div></section>
+
+  <section id="experience"><div class="wrap reveal">
+    <div class="section-head"><div><div class="kicker">04 / Experience</div><h2>Where I've contributed.</h2></div><p class="section-intro">Building and maintaining software in real product environments, collaborating across engineering and business teams.</p></div>
+    <div class="experience"><div class="exp-date">MAY 2022 — NOV 2025</div><div class="exp-main"><h3>Full Stack Developer</h3><div class="exp-company">Curacel · Healthcare technology / InsurTech</div><p>Built and maintained production features across Laravel services and frontend applications for a platform serving 9,000+ insurers and healthcare providers. Contributed to claims and payment workflows, LLM-assisted clinical vetting, conversational AI, document retrieval and voice integrations. Worked with Vue.js, React Native, APIs, automated tests and production support.</p></div></div>
+    <div class="experience"><div class="exp-date">MAR 2024 — JUL 2024</div><div class="exp-main"><h3>Web Developer (Part-Time)</h3><div class="exp-company">Data Products LLC · USA</div><p>Implemented WordPress interfaces from Figma designs, customised content structures using ACF Pro and integrated a multi-model chatbot.</p></div></div>
+    <div class="experience"><div class="exp-date">SEP 2020 — OCT 2021</div><div class="exp-main"><h3>Designer and Programmer</h3><div class="exp-company">Mul-T-Lock Nigeria Ltd · Lagos, Nigeria</div><p>Programmed CNC punching and laser-cutting machines from CAD specifications, translating engineering drawings into machine-ready steel components.</p></div></div>
+  </div></section>
+
+  <section id="research"><div class="wrap reveal">
+    <div class="section-head"><div><div class="kicker">05 / Research & education</div><h2>Research that informs<br>how I build.</h2></div></div>
+    <div class="research-box"><div><div class="kicker">MRes dissertation</div><h3>Cross-Modal Reasoning-Aware Test-Time Training (CRATTT) for Robust Open-Vocabulary Object Detection</h3><p>Investigated the robustness of open-vocabulary object detectors under image corruption and distribution shift, exploring test-time adaptation and reliability-aware approaches.</p></div><div class="degree">MRes AI · DISTINCTION<br>2026</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px">
+      <div class="skill"><div class="kicker">2026</div><h3>MRes Artificial Intelligence</h3><p style="font-size:12px;color:var(--muted);margin:0">University of Greater Manchester · Distinction</p></div>
+      <div class="skill"><div class="kicker">2020</div><h3>BTech Building Technology</h3><p style="font-size:12px;color:var(--muted);margin:0">Bells University of Technology · First Class Honours</p></div>
+    </div>
+  </div></section>
+
+  <section class="contact" id="contact"><div class="wrap reveal">
+    <div class="kicker">06 / Contact</div><h2>Have an interesting problem to solve?</h2><p>I'm open to conversations about software engineering, applied AI, research and opportunities where I can build useful technology with a strong team.</p>
+    <div class="contact-links"><a class="btn btn-primary" href="mailto:dadavictord@gmail.com">dadavictord@gmail.com ↗</a><a class="btn btn-secondary" href="https://www.linkedin.com/in/victor-dada/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn btn-secondary" href="https://github.com/deevictor1" target="_blank" rel="noopener">GitHub ↗</a></div>
+  </div></section>
+</main>
+<footer class="wrap footer"><span>© <span id="year"></span> Victor Dada. Built with purpose.</span><span>Greater Manchester, United Kingdom · <a href="#home">Back to top ↑</a></span></footer>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+  const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (entry.isIntersecting) { entry.target.classList.add("visible"); observer.unobserve(entry.target); }
+  }), {threshold: .12});
+  document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+</script>
+</body></html>
